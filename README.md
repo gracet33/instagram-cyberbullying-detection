@@ -4,6 +4,8 @@
 
 My Master of Data Science research project (Universiti Malaya).
 
+📓 **Full analysis:** [`instagram_cyberbullying_research.ipynb`](instagram_cyberbullying_research.ipynb), with code, charts and results for every model. The printed data tables are left out to protect the Instagram users in the dataset.
+
 ## What I did
 1. **Data:** the BullyBlocker Instagram dataset (Hamlett et al., 2022; 1,065 bullying and 7,389 non-bullying comments), plus recent comments I scraped from 31 Instagram accounts (influencers, celebrities, politicians and news outlets)
 2. **Instagram-aware clean-up:** kept @mentions as a special token, turned emojis into words, removed links and handled Instagram hashtags and slang; balanced the classes to 3 non-bullying comments per bullying one
